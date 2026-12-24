@@ -1,0 +1,104 @@
+{
+  "vertical": "simul8",
+  "services": [],
+  "apps": [
+    {
+      "slug": "console",
+      "web_dir": "build/web",
+      "listing": {
+        "app_name": "Simul8:Console",
+        "app_slug": "simul8-console",
+        "description": "The simulator operator console: simulator status, scenario picker, seeded world, live message log, clock advance, and the per-environment provider config.",
+        "backend_url": "",
+        "supports_dcr": true,
+        "visibility": "public",
+        "status": "published",
+        "auth_mode": "staff",
+        "allow_signup": false,
+        "oauth_defaults": {
+          "grant_types": [
+            "authorization_code",
+            "refresh_token"
+          ],
+          "response_types": [
+            "code"
+          ],
+          "token_endpoint_auth_method": "none",
+          "scopes": [
+            "email",
+            "offline_access",
+            "openid",
+            "profile",
+            "simul8:cards:admin",
+            "simul8:cards:simulator:read",
+            "simul8:cards:simulator:write",
+            "simul8:control:admin",
+            "simul8:control:simulator:read",
+            "simul8:control:simulator:write",
+            "simul8:data:admin",
+            "simul8:data:simulator:read",
+            "simul8:data:simulator:write",
+            "simul8:identity:admin",
+            "simul8:identity:simulator:read",
+            "simul8:identity:simulator:write",
+            "simul8:mail:admin",
+            "simul8:mail:simulator:read",
+            "simul8:mail:simulator:write",
+            "simul8:mobile:admin",
+            "simul8:mobile:simulator:read",
+            "simul8:mobile:simulator:write",
+            "simul8:payments:admin",
+            "simul8:payments:simulator:read",
+            "simul8:payments:simulator:write",
+            "simul8:pki:admin",
+            "simul8:pki:simulator:read",
+            "simul8:pki:simulator:write",
+            "simul8:push:admin",
+            "simul8:push:simulator:read",
+            "simul8:push:simulator:write"
+          ],
+          "consent_required": false
+        },
+        "roles": [
+          {
+            "name": "simul8-console-operator",
+            "description": "Simul8:Console operator - the simulator operator surface for every family.",
+            "scopes": [
+              "email",
+              "offline_access",
+              "openid",
+              "profile",
+              "simul8:cards:admin",
+              "simul8:cards:simulator:read",
+              "simul8:cards:simulator:write",
+              "simul8:control:admin",
+              "simul8:control:simulator:read",
+              "simul8:control:simulator:write",
+              "simul8:data:admin",
+              "simul8:data:simulator:read",
+              "simul8:data:simulator:write",
+              "simul8:identity:admin",
+              "simul8:identity:simulator:read",
+              "simul8:identity:simulator:write",
+              "simul8:mail:admin",
+              "simul8:mail:simulator:read",
+              "simul8:mail:simulator:write",
+              "simul8:mobile:admin",
+              "simul8:mobile:simulator:read",
+              "simul8:mobile:simulator:write",
+              "simul8:payments:admin",
+              "simul8:payments:simulator:read",
+              "simul8:payments:simulator:write",
+              "simul8:pki:admin",
+              "simul8:pki:simulator:read",
+              "simul8:pki:simulator:write",
+              "simul8:push:admin",
+              "simul8:push:simulator:read",
+              "simul8:push:simulator:write"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
